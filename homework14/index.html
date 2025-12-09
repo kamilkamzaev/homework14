@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>document</title>
+    <style>
+      body {
+        margin: 0px;
+        display: contents;
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #fffcf9;
+        color: #3d1f14;
+        padding: 10px;
+      }
+      header {
+        background-color: #3d1f14;
+        color: #ffffff;
+        text-align: center;
+        padding: 20px 0;
+        font-size: 25px;
+        font-weight: bold;
+        letter-spacing: 0.5px;
+      }
+      .wrapper {
+        max-width: 1300px;
+        margin: 40px auto;
+        display: grid;
+        grid-template-columns: 2fr 2fr;
+        gap: 10px;
+        padding: 20px 20px;
+      }
+      .card {
+        background-color: #fdfde4;
+        border-radius: 10px;
+        padding: 30px 30px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0, 0.08);
+      }
+      .card h3 {
+        color: #000000;
+        font-size: 16px;
+        margin-bottom: 15px;
+        letter-spacing: 0.5px;
+      }
+      .item {
+        display: flex;
+        justify-content: space-between;
+        padding: 15px 0;
+        border-bottom: 1px solid #3d1f14;
+      }
+      .item:last-child {
+        border-bottom: none;
+      }
+      .item-info {
+        max-width: 75%;
+      }
+      .item-name {
+        font-weight: bold;
+        font-size: 15px;
+        margin-bottom: 3px;
+      }
+      .item-desc {
+        color: #80604a;
+        font-size: 13px;
+      }
+      .item-price {
+        font-weight: bold;
+        font-size: 15px;
+        color: #3d1f14;
+      }
+      input {
+        width: 93%;
+        padding: 10px 15px;
+        border: 2px solid #b26b3c;
+        border-radius: 25px;
+        outline: none;
+        margin: 5px;
+        font-size: 14px;
+      }
+      .sum {
+        grid-column: span 2;
+        margin: 20px;
+        font-size: 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .sum p {
+        margin: 20px;
+      }
+      .sum strong {
+        font-size: 17px;
+      }
+      button {
+        width: 100%;
+        background-color: #e1b286;
+        border: none;
+        border-radius: 25px;
+        padding: 15px;
+        font-size: 16px;
+        font-weight: bold;
+        color: #3d1f14;
+        margin-top: 20px;
+        cursor: pointer;
+      }
+      button:hover {
+        background-color: #80604a;
+      }
+    </style>
+  </head>
+  <body>
+    <header>Coffee Masters</header>
+
+    <div class="wrapper">
+      <div class="card">
+        <h3>ITEMS</h3>
+
+        <div class="item">
+          <div class="item-info">
+            <div class="item-name">Cappucino</div>
+            <div class="item-desc">Light Foam</div>
+          </div>
+          <div class="item-price">$6.00</div>
+        </div>
+
+        <div class="item">
+          <div class="item-info">
+            <div class="item-name">Cappucino</div>
+            <div class="item-desc">Almond Milk<br />Double Espresso Shot</div>
+          </div>
+          <div class="item-price">$7.90</div>
+        </div>
+
+        <div class="item">
+          <div class="item-info">
+            <div class="item-name">Croissant</div>
+            <div class="item-desc">Butter</div>
+          </div>
+          <div class="item-price">$5.37</div>
+        </div>
+      </div>
+      <div>
+        <div class="card">
+          <h3>NAME</h3>
+          <input type="text" placeholder="Name for order" />
+        </div>
+
+        <div class="card" style="margin-top: 25px">
+          <h3>PAYMENT</h3>
+          <input type="text" placeholder="Card number" />
+          <input type="text" placeholder="CCV number" />
+        </div>
+      </div>
+      <div class="sum">
+        <p>Subtotal: $19.27</p>
+        <p>Tax: $0.96</p>
+        <p><strong>Total: $20.23</strong></p>
+        <button>Place order</button>
+      </div>
+    </div>
+  </body>
+</html>
